@@ -1,0 +1,9 @@
+{
+  "id": "smart-link",
+  "name": "Smart Link",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Semantically suggests [[wikilinks]] to existing notes while you write, using the Google Gemini API to understand what the current note is about — not just literal title matches.",
+  "author": "Mohammadreza Rashidian",
+  "isDesktopOnly": false
+}

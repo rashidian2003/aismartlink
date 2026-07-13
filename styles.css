@@ -1,0 +1,104 @@
+/* Smart Link — suggestion modal styling. */
+
+.sml-modal {
+	min-width: 320px;
+}
+
+.sml-modal-title {
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+.sml-empty {
+	color: var(--text-muted);
+}
+
+.sml-suggestion-list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5em;
+	max-height: 60vh;
+	overflow-y: auto;
+}
+
+.sml-suggestion {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	padding: 0.6em 0.75em;
+	background: var(--background-secondary);
+}
+
+.sml-suggestion-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5em;
+}
+
+.sml-suggestion-title {
+	font-weight: 600;
+}
+
+.sml-confidence {
+	font-size: 0.8em;
+	font-variant-numeric: tabular-nums;
+	padding: 0.05em 0.45em;
+	border-radius: var(--radius-s);
+	color: var(--text-on-accent);
+	white-space: nowrap;
+}
+
+.sml-conf-high {
+	background: var(--color-green, #2e9e56);
+}
+
+.sml-conf-mid {
+	background: var(--color-yellow, #b8912b);
+}
+
+.sml-conf-low {
+	background: var(--color-red, #b3453b);
+}
+
+.sml-suggestion-reason {
+	margin: 0.35em 0 0.5em;
+	color: var(--text-muted);
+	font-size: 0.9em;
+}
+
+.sml-suggestion-actions {
+	display: flex;
+	gap: 0.5em;
+}
+
+.sml-suggestion-actions button {
+	font-size: 0.85em;
+}
+
+/* Live typing: status-bar hint. Empty (no matches) → collapsed & invisible. */
+.sml-statusbar {
+	cursor: pointer;
+	padding: 0;
+}
+
+.sml-statusbar.sml-statusbar-active {
+	padding: 0 0.4em;
+	color: var(--text-accent);
+}
+
+/* Live typing: margin (gutter) icon next to the active paragraph. */
+.sml-gutter {
+	min-width: 0;
+}
+
+.sml-gutter-icon {
+	cursor: pointer;
+	font-size: 0.8em;
+	line-height: 1;
+	padding: 0 0.15em;
+	opacity: 0.75;
+}
+
+.sml-gutter-icon:hover {
+	opacity: 1;
+}
